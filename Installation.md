@@ -21,3 +21,5 @@ Install the following:
 
     # Reload udev rules to ensure the new permissions take effect
     sudo udevadm control --reload-rules
+
+_Make sure to disconnect and reconnect your Stream Deck device after applying the udev rules_
