@@ -8,8 +8,10 @@ Install the following:
 
     sudo install -y libudev-dev libusb-1.0-0-dev libhidapi-libusb0
 
-    # udev rule to allow all users non-root access to Elgato StreamDeck devices:
+    # Add your user to plugdev group
     sudo usermod -a -G plugdev `whoami`
+
+    # udev rule to allow all users non-root access to Elgato StreamDeck devices:
     sudo tee /etc/udev/rules.d/10-streamdeck.rules << EOF
     SUBSYSTEM=="usb", ATTRS{idVendor}=="0fd9", ATTRS{idProduct}=="0060", MODE:="660", GROUP="plugdev"
     SUBSYSTEM=="usb", ATTRS{idVendor}=="0fd9", ATTRS{idProduct}=="0063", MODE:="660", GROUP="plugdev"
