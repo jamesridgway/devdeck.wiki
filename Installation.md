@@ -23,3 +23,7 @@ Install the following:
     sudo udevadm control --reload-rules
 
 _Make sure to disconnect and reconnect your Stream Deck device after applying the udev rules_
+
+## Installing DevDeck
+
+    pip install devdeck
