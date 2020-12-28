@@ -25,5 +25,12 @@ Install the following:
 _Make sure to disconnect and reconnect your Stream Deck device after applying the udev rules_
 
 # Installing DevDeck
+Install devdeck by running:
 
     pip install devdeck
+
+You should then be able to run DevDeck by running:
+
+   devdeck
+
+The first time that DevDeck is run, it will generate a basic `~/.devdeck/settings.yml` populated with the clock control for any Stream Decks that are connected.
