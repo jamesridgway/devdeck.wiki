@@ -6,7 +6,7 @@ A HID backend is required to interact with the StreamDeck, otherwise you will en
 ## Ubuntu
 Install the following:
 
-    sudo install -y libudev-dev libusb-1.0-0-dev libhidapi-libusb0
+    sudo apt install -y libudev-dev libusb-1.0-0-dev libhidapi-libusb0
 
     # Add your user to plugdev group
     sudo usermod -a -G plugdev `whoami`
