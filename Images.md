@@ -1,0 +1,1 @@
+DevDeck renders images at 512x512 resolution
