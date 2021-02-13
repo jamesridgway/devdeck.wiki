@@ -122,8 +122,64 @@ decks:
 
 ## Volume Level Control
 
-TODO
+Set an output audio interface to a specific volume level.
+
+Please note that this control requires PulseAudio.
+
+| Setting      | Description
+| -----------  | ------------------------------------------------ |
+| `output`     | Description of the output interface              |
+| `Level`      | Volume level (0-100)                             |
+
+`pacmd` can be used to list output interfaces:
+
+```
+pacmd list-sinks | grep "device.description ="
+```
+
+Example usage:
+
+```
+decks:
+  - serial_number: "ABC123456789"
+    name: 'devdeck.decks.single_page_deck_controller.SinglePageDeckController'
+    settings:
+      controls:
+        - name: 'devdeck.controls.volume_level_control.VolumeLevelControl'
+          key: 0
+          settings:
+            output: Built-in Audio Analogue Stereo
+            level: 80
+```
+
+The above example will provide a control that will set the volume level to 80% on the given output interface
 
 ## Volume Mute Control
 
-TODO
+Toggles the mute state of an output audio interface.
+
+Please note that this control requires PulseAudio.
+
+| Setting      | Description
+| -----------  | ------------------------------------------------ |
+| `output`     | Description of the output interface              |
+
+`pacmd` can be used to list output interfaces:
+
+```
+pacmd list-sinks | grep "device.description ="
+```
+
+Example usage:
+
+```
+decks:
+  - serial_number: "ABC123456789"
+    name: 'devdeck.decks.single_page_deck_controller.SinglePageDeckController'
+    settings:
+      controls:
+        - name: 'devdeck.controls.volume_mute_control.VolumeMuteControl'
+          key: 0
+          settings:
+            output: Built-in Audio Analogue Stereo
+```
