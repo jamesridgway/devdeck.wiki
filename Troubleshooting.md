@@ -1,3 +1,14 @@
+## Logging
+DevDeck will write all logs to `~/.devdeck/devdeck.log`.
+
+If you are running DevDeck as a background process, you can tail the logs by running:
+
+```
+tail -f ~/.devdeck/devdeck.log
+```
+
+Log files should be rotated every 1MB and the last 5 log files will be retained.
+
 ## Probe failed to find any functional HID backend.
 **Issue:**
 
