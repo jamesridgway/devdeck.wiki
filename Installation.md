@@ -3,6 +3,11 @@ A HID backend is required to interact with the StreamDeck, otherwise you will en
 
     StreamDeck.DeviceManager.ProbeError: ('Probe failed to find any functional HID backend.', {'libusb': TransportError("No suitable LibUSB HIDAPI library found on this system. Is the 'libhidapi-libusb.so' library installed?")})                                         
 
+## macOS
+Install the following using [Homebrew](https://brew.sh/):
+
+    brew install hidapi
+
 ## Ubuntu
 Install the following:
 
