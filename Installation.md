@@ -3,6 +3,13 @@ A HID backend is required to interact with the StreamDeck, otherwise you will en
 
     StreamDeck.DeviceManager.ProbeError: ('Probe failed to find any functional HID backend.', {'libusb': TransportError("No suitable LibUSB HIDAPI library found on this system. Is the 'libhidapi-libusb.so' library installed?")})                                         
 
+## Windows
+Install `hidapi.dll` to a folder on your systems `%PATH%` directory list
+
+1. Download the DLL from the [libUSB release page](https://github.com/libusb/hidapi/releases)
+2. Extract to a directory
+3. Ensure that the directory is added to your `%PATH%` variable.
+
 ## macOS
 Install the following using [Homebrew](https://brew.sh/):
 
