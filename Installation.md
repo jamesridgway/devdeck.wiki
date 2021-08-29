@@ -24,7 +24,7 @@ Install the following:
 
 _Make sure to disconnect and reconnect your Stream Deck device after applying the udev rules_
 
-# Raspberry PI / Raspbian
+## Raspberry PI / Raspbian
 
 Install the following:
 
